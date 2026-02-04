@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Required for Sharp to work in Vercel serverless functions
+  serverExternalPackages: ['sharp'],
+
   // Ensure proper SEO headers
   async headers() {
     return [
